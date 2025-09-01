@@ -10,7 +10,5 @@ process.on("uncaughtException", (err) => {
 });
 
 const server = app.listen(PORT, () => {
-  console.log(`Server running`);
+  console.log(`Server running ${PORT}`);
 });
-
-
