@@ -12,7 +12,7 @@ exports.getContractdETH = asyncErrorHandler(async (req, res, next) => {
     const totalSupply = await contract.totalSupply();
     const name = await contract.name();
     const owner = await contract.owner();
-    res.json({
+    res.status(200).send({
       message: "Connected to contract",
       name: name,
       address: onChainContractAddress,
